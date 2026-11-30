@@ -1,6 +1,6 @@
 # Material suplementar — revisão multivocal de Engenharia de Dados em RAG
 
-Arquivo complementar ao manuscrito *Engenharia de Dados em Sistemas RAG: Práticas, Desafios e Adaptações*. O corpus final contém 88 fontes e 244 evidências. Os registros de seleção, extração e auditoria estão disponíveis nos arquivos abaixo.
+Arquivo complementar ao manuscrito *Engenharia de Dados em Sistemas RAG: Práticas, Desafios e Adaptações*. O corpus final contém 87 fontes e 240 evidências. Os registros de seleção, extração e auditoria estão disponíveis nos arquivos abaixo.
 
 ## Registros da revisão
 
@@ -9,31 +9,34 @@ Todos os registros estão em uma única planilha, [Registros_MLR.xlsx](Registros
 | Aba | Conteúdo |
 |---|---|
 | Fontes | Decisão final de cada fonte acadêmica, candidata cinzenta avaliada no texto integral e candidato priorizado do *forward snowballing*, com critério, pontuação e avaliador atribuído na auditoria |
+| Triagem_decisoes | As 80 decisões humanas das oito rodadas da triagem acadêmica, com posição no ranqueamento, critério, justificativa humana, justificativa do modelo, horário (BRT) e destino final no corpus |
 | Cinzenta_consultas | Consultas da DEV Community, do Hacker News e dos portais, com parâmetros, data e ocorrências |
 | Cinzenta_triagem | Os 210 candidatos cinzentos únicos, com pré-triagem, motivo e decisão final |
 | Qualidade_QA e Qualidade_QG | Notas QA1–QA6 das acadêmicas e QG1–QG6 das 61 candidatas cinzentas |
-| Evidencias | As 244 evidências válidas (179 acadêmicas e 65 cinzentas), com identificador estável (por exemplo, `C05-e02`), etapa, dimensão transversal (`31/8/7/10` nas cinzentas e `48/18/23/30` nas acadêmicas, conforme a Tabela 15 do artigo), prática, localização, excerto e as linhas das Tabelas QP1–QP3 em que aparecem |
-| QP1, QP2, QP3_temas, QP3_codificacao | Vínculo entre as evidências e as Tabelas 17, 18 e 19 |
-| QP3_34_temas | Correspondência entre os 34 temas iniciais e as linhas da Tabela 19 |
-| Auditoria_registro e Auditoria_itens | Base documental da auditoria humana (seção 3.3.7) e lista nominal dos itens conferidos |
+| Evidencias | As 240 evidências válidas (175 acadêmicas e 65 cinzentas), com identificador estável (por exemplo, `C05-e02`), etapa, dimensão transversal (`31/8/7/10` nas cinzentas e `47/17/22/30` nas acadêmicas, conforme a Tabela 9 do artigo), prática, localização, excerto e as linhas das Tabelas QP1–QP3 em que aparecem |
+| QP1, QP2, QP3_temas, QP3_codificacao | Vínculo entre as evidências e as Tabelas 11, 12 e 13 |
+| QP3_34_temas | Correspondência entre os 34 temas iniciais e as linhas da Tabela 13 |
+| Auditoria_registro e Auditoria_itens | Base documental da auditoria humana (seção 3.2.7) e lista nominal dos itens conferidos |
 | Forward | Pré-triagem dos 242 citantes novos do *forward snowballing* que mencionavam RAG (os outros 158 receberam sugestão de exclusão por I2) |
 
 ## Classificação das Tabelas 1–4 do manuscrito
 
 | Tabela | Papel no texto principal | Decisão |
 |---|---|---|
-| 1: ciclo de vida S1–S8 | Lente de codificação | Mantida no referencial |
-| 2: BI/RAG | Lente de comparação contextual | Mantida no referencial |
-| 3: configuração da recuperação | Lente para localizar decisões técnicas | Mantida no referencial |
+| 1: configuração da recuperação | Lente para localizar decisões técnicas | Mantida no referencial |
+| 2: ciclo de vida S1–S8 | Lente de codificação | Mantida no referencial |
+| 3: BI/ML/RAG | Lente de comparação contextual | Mantida no referencial |
 | 4: falhas observáveis | Lente diagnóstica | Mantida no referencial |
 
 ## Protocolo completo de busca e seleção
 
-As famílias acadêmicas S1–S8 e as cinzentas G1–G8 foram associadas às etapas do ciclo de vida dos dados. As strings abaixo preservam os operadores, termos e filtros registrados. O desenho metodológico, a matriz PICOC, as contagens por mecanismo, as oito rodadas de triagem e o fluxo PRISMA constam em seção de Metodologia do manuscrito.
+As famílias acadêmicas S1–S8 e as cinzentas G1–G8 foram associadas às etapas do ciclo de vida dos dados. As strings abaixo preservam os operadores, termos e filtros registrados. O desenho metodológico, a matriz PICOC e o fluxo de seleção (Figura 2) constam na Metodologia do manuscrito; o ciclo de busca e seleção acadêmica está na Figura S1, e as contagens por mecanismo, por rodada e de cobertura da triagem, nas Tabelas S1–S6 abaixo.
 
 As questões de pesquisa e a matriz PICOC foram refinadas após o rascunho inicial do protocolo operacional registrado em [config/review_protocol.yaml](../config/review_protocol.yaml). Na formulação final do artigo, a QP1 focalizou as práticas por etapa S1–S8, a QP2 examinou adaptações e desafios documentados, e a QP3 comparou os achados entre literatura acadêmica e cinzenta. Na PICOC final, a dimensão Comparação passou a explicitar essa distribuição entre os dois tipos de literatura; o contraste com BI/Analytics e outros contextos de engenharia de dados foi mantido apenas quando sustentado pelas fontes. O arquivo YAML preservou a formulação usada na triagem histórica e não substituiu as questões e a PICOC finais do manuscrito.
 
-O *backward snowballing* recuperou 905 registros: 845 novos, 58 coincidentes com buscas diretas e 2 duplicatas internas ou registros sem metadados mínimos, descartados antes da deduplicação. O *forward snowballing* recuperou 426 citantes: 26 já no corpus e 400 novos. Dos novos, 95 foram priorizados e 305 não priorizados; nenhum foi incorporado nesta execução pelo limite de esforço de avaliação e pelo escopo definido para o estudo. Consulte a aba Forward da planilha.
+O *backward snowballing* foi executado nove vezes na Scopus, pela lista de referências que a *Abstract Retrieval API* retorna para cada semente (oito execuções concluídas sem erro e uma parcial), sem reaplicar as strings S1–S8 e sem filtro temporal. Nas três primeiras execuções, as 41 sementes foram registros que a pré-triagem do modelo sugerira incluir com prioridade alta, dentro do recorte temporal e escolhidos para cobrir as etapas e as dimensões transversais; dez delas não foram localizadas na Scopus. Nas seis execuções seguintes, as 42 sementes foram fontes já incluídas pelos pesquisadores. As nove execuções recuperaram 905 referências candidatas (389 nas três primeiras e 516 nas seis seguintes): 845 registros novos, 58 coincidentes com as buscas diretas e 2 duplicados internamente ou sem metadados mínimos, descartados antes da deduplicação. Nas duas últimas execuções, os 32 registros inéditos receberam sugestão de exclusão, 29 deles por serem anteriores a 2024, e nenhum chegou à revisão humana. Das 60 fontes incluídas na triagem, 55 têm proveniência da Scopus e 13 da ACL Anthology; 58 vieram das buscas diretas e seis também do *snowballing*, duas delas (A31 e A33) exclusivamente por essa via (as contagens se sobrepõem).
+
+O *forward snowballing* (OpenAlex, 14/11/2026) partiu das 52 fontes então consideradas adequadas, antes do rebaixamento de A57 e da exclusão de A40; duas sementes não estavam indexadas na base. Recuperou 426 citantes publicados a partir de 2024: 26 já no corpus e 400 novos. Entre os novos, 158 não mencionavam RAG no título nem no resumo e receberam sugestão de exclusão por I2; na pré-triagem dos 242 restantes, 71 receberam sugestão de inclusão, 24 ficaram ambíguos e 147 receberam sugestão de exclusão por E3. Dos novos, 95 foram priorizados e 305 não priorizados; nenhum foi incorporado nesta execução pelo limite de esforço de avaliação e pelo escopo definido para o estudo. Consulte a aba Forward da planilha.
 
 ### Strings acadêmicas S1–S8
 
@@ -60,6 +63,102 @@ O *backward snowballing* recuperou 905 registros: 845 novos, 58 coincidentes com
 | G6 | Uso e feedback | <code>("retrieval augmented generation" OR "retrieval-augmented generation")</code><br><code>AND ("RAG evaluation" OR "retrieval evaluation" OR observab* OR tracing OR "user feedback")</code><br><code>AND ("technical guide" OR "technical documentation" OR "engineering blog" OR "white paper" OR "technical report" OR "reference architecture" OR "case study" OR "best practices")</code> |
 | G7 | Manutenção | <code>("retrieval augmented generation" OR "retrieval-augmented generation")</code><br><code>AND (freshness OR reindex* OR "document update*" OR "corpus update*" OR "incremental update*" OR version*)</code><br><code>AND ("technical guide" OR "technical documentation" OR "engineering blog" OR "white paper" OR "technical report" OR "reference architecture" OR "case study" OR "best practices")</code> |
 | G8 | Descarte | <code>("retrieval augmented generation" OR "retrieval-augmented generation")</code><br><code>AND ("data deletion" OR "document deletion" OR deindex* OR erasure OR retention OR purge OR expiration)</code><br><code>AND ("technical guide" OR "technical documentation" OR "engineering blog" OR "white paper" OR "technical report" OR "reference architecture" OR "case study" OR "best practices")</code> |
+
+## Figura e tabelas do método (S1–S6)
+
+Estes elementos saíram do manuscrito para reduzir a seção de metodologia; o texto do artigo remete a eles pelo número.
+
+**Figura S1.** Ciclo de busca e seleção das fontes acadêmicas ([PDF](../docs/figuras/figura3_ciclo_selecao.pdf)).
+
+![Ciclo de busca e seleção das fontes acadêmicas](../docs/figuras/figura3_ciclo_selecao.png)
+
+Fluxo principal: buscas S1–S8 na Scopus e na ACL Anthology, consolidação com deduplicação, pré-triagem sugerida pelo modelo de linguagem, lista curta dos não revisados mais próximos das fontes validadas, ranqueamento de dez candidatos pelo modelo e decisão humana de incluir ou excluir, com critério e justificativa; as três últimas etapas se repetem a cada rodada. As inclusões formam as fontes validadas, que realimentam a lista curta e o ranqueamento e servem de sementes ao *snowballing*; as sementes iniciais do *backward* vieram de sugestões da pré-triagem. As fontes validadas também alimentam a análise e o refinamento das strings, cuja nova versão só volta às buscas com aprovação. Após cada rodada, os pesquisadores avaliam os critérios de parada.
+
+**Tabela S1.** Ocorrências brutas das consultas exploratórias na IEEE Xplore (sem coleta para o corpus).
+
+| Família | Etapa | Resultados |
+|---|---|---:|
+| S1 | Fontes | 343 |
+| S2 | Ingestão | 173 |
+| S3 | Armazenamento | 452 |
+| S4 | Preparação | 470 |
+| S5 | Disponibilização | 443 |
+| S6 | Uso e feedback | 235 |
+| S7 | Manutenção | 188 |
+| S8 | Descarte | 75 |
+
+**Tabela S2.** Ocorrências brutas das consultas exploratórias na ACM Digital Library (sem coleta para o corpus). Na ACM, as strings foram aplicadas somente ao campo *Abstract*, porque a busca em texto completo retornava muitos registros em que os termos apareciam de forma incidental.
+
+| Família | Etapa | Resultados |
+|---|---|---:|
+| S1 | Fontes | 13 |
+| S2 | Ingestão | 27 |
+| S3 | Armazenamento | 33 |
+| S4 | Preparação | 51 |
+| S5 | Disponibilização | 63 |
+| S6 | Uso e feedback | 57 |
+| S7 | Manutenção | 33 |
+| S8 | Descarte | 128 |
+
+**Tabela S3.** Resultados das buscas acadêmicas por família. Como um registro pode atender a mais de uma família, as ocorrências superam os registros únicos.
+
+| Família | Etapa | Scopus | ACL Anthology |
+|---|---|---:|---:|
+| S1 | Fontes | 542 | 46 |
+| S2 | Ingestão | 340 | 18 |
+| S3 | Armazenamento | 724 | 13 |
+| S4 | Preparação | 712 | 81 |
+| S5 | Disponibilização | 768 | 113 |
+| S6 | Uso e feedback | 290 | 32 |
+| S7 | Manutenção | 291 | 19 |
+| S8 | Descarte | 99 | 10 |
+| Ocorrências | | 3.766 | 332 |
+| Registros únicos na base | | 3.142 | 299 |
+
+**Tabela S4.** Resultados da recuperação cinzenta automatizada por família. Na DEV Community, os aderentes são as publicações a partir de 2024 que atenderam à expressão da família; no Hacker News, as ocorrências são o total informado pelo mecanismo para as consultas da família, das quais foram lidos 1.897 resultados. Como uma publicação pode atender a mais de uma família, a soma das colunas excede os candidatos únicos.
+
+| Família | DEV: aderentes | DEV: candidatos | HN: ocorrências | HN: candidatos |
+|---|---:|---:|---:|---:|
+| G1 | 6 | 6 | 494 | 0 |
+| G2 | 81 | 15 | 1.361 | 13 |
+| G3 | 289 | 15 | 546 | 11 |
+| G4 | 438 | 15 | 451 | 30 |
+| G5 | 264 | 15 | 210 | 24 |
+| G6 | 175 | 15 | 408 | 14 |
+| G7 | 160 | 15 | 239 | 4 |
+| G8 | 10 | 10 | 160 | 1 |
+| Candidatos únicos | | 104 | | 94 |
+
+**Tabela S5.** Decisões humanas por rodada da triagem acadêmica (Arthur, 25–27/09/2026).
+
+| Rodada | Incluídas | Excluídas |
+|---|---:|---:|
+| r001 | 10 | 0 |
+| r002 | 9 | 1 |
+| r003 | 8 | 2 |
+| r004 | 9 | 1 |
+| r005 | 6 | 4 |
+| r006 | 5 | 5 |
+| r007 | 6 | 4 |
+| r008 | 7 | 3 |
+| Total | 60 | 20 |
+
+**Tabela S6.** Fontes incluídas na triagem por etapa do ciclo de vida e por dimensão transversal, segundo a associação da pré-triagem (título e resumo). Conta fontes, não evidências; serviu apenas como indicador de cobertura da triagem. A distribuição extraída do texto integral está na Tabela 9 do artigo.
+
+| ID | Etapa ou dimensão | Fontes |
+|---|---|---:|
+| S1 | Fontes | 10 |
+| S2 | Ingestão | 17 |
+| S3 | Armazenamento | 27 |
+| S4 | Preparação | 27 |
+| S5 | Disponibilização | 18 |
+| S6 | Uso e feedback | 13 |
+| S7 | Manutenção | 4 |
+| S8 | Descarte | 3 |
+| — | Qualidade | 24 |
+| — | Segurança | 16 |
+| — | Governança | 11 |
+| — | Rastreabilidade | 11 |
 
 ## Critérios completos de inclusão e exclusão
 
@@ -113,23 +212,25 @@ O registro complementar de objetividade indicou quando uma fonte cinzenta promov
 
 ## Decisões da auditoria final
 
-A57 foi rebaixada para QA abaixo de 4,0 e excluída do corpus. A01, A11, A27, A28, A38, A41, A50 e A54 também ficaram fora da síntese. C09, C16, C17 e C21 foram incluídas com restrição de uso numérico: seus valores ilustrativos, promocionais ou não comparáveis não sustentam resultados empíricos. As decisões individuais constam em aba Fontes da planilha.
+A57 foi rebaixada para QA abaixo de 4,0 e excluída do corpus. A40 (QA = 5,0), que havia entrado com ressalva, foi excluída na auditoria final, única exclusão acima do corte: a evidência era majoritariamente secundária, os resultados quantitativos não descreviam conjunto de dados, consultas, protocolo nem *hardware*, e o registro bibliográfico era inconsistente (o DOI 10.51483/ijaiml.6.2s.2026.807-816 não corresponde ao número 3s do volume 6). Suas quatro evidências saíram da aba Evidencias e da codificação da QP3. A01, A11, A27, A28, A38, A41, A50 e A54 também ficaram fora da síntese. C09, C16, C17 e C21 foram incluídas com restrição de uso numérico: seus valores ilustrativos, promocionais ou não comparáveis não sustentam resultados empíricos. As decisões individuais constam em aba Fontes da planilha.
 
 ## Execução da seleção da literatura cinzenta
+
+A API da DEV Community não oferece busca textual: foram reunidas as 6.059 publicações com a etiqueta `rag`, pela listagem cronológica e pelo filtro de mais populares dos últimos 1.100 dias, e as expressões G1–G8 foram aplicadas localmente ao título, à descrição e às etiquetas das publicações a partir de 2024. A API do Hacker News (Algolia) não interpreta `OR` nem curingas: cada termo do bloco de etapa foi combinado com o domínio, expresso como `retrieval augmented generation` ou como `RAG`, em 92 consultas restritas a publicações do tipo *story* a partir de 01/01/2024, e foram mantidas as publicações com endereço externo cujo título ou URL contivesse um termo do domínio e um termo da família. Os parâmetros de cada consulta estão na aba Cinzenta_consultas.
 
 As três frentes (DEV Community, Hacker News e portais institucionais) resultaram em 210 candidatos únicos após a consolidação pela URL. Os 198 candidatos das APIs passaram por pré-triagem conduzida com apoio de inteligência artificial, que sugeriu classificações de elegibilidade a partir do título e da descrição; as 12 páginas dos portais, escolhidas nas buscas dirigidas, seguiram diretamente para a avaliação do texto integral. Foram excluídos 149 registros por E3 ou E4, e 61 candidatas foram encaminhadas à avaliação do texto integral. Eric examinou diretamente as sugestões automatizadas, realizou a revisão da filtragem e assumiu as decisões finais de elegibilidade. Das 61 candidatas, 37 foram incluídas e 24 excluídas (QG < 4: 9; E4: 6; E5: 3; I1: 3; QG1 = 0: 2; QG6 = 0: 1). Duas páginas inacessíveis no endereço original foram avaliadas a partir de cópias do Internet Archive.
 
 A revisão humana foi realizada durante o processo de pesquisa, sem a produção de um registro individualizado das concordâncias e divergências em relação às sugestões automatizadas. Essa característica limita a reconstrução retrospectiva de cada decisão, embora os registros de candidatos, critérios, classificações e resultados finais tenham sido preservados. Os 65 excertos cinzentos foram verificados automaticamente contra os textos arquivados: todos constam literalmente deles. Essa verificação atesta a correspondência textual, não a adequação da etapa, da prática ou da adaptação atribuídas.
 
-## Base documental da auditoria humana (seção 3.3.7)
+## Base documental da auditoria humana (seção 3.2.7)
 
-Na divisão efetiva de responsabilidade posterior à seleção, Arthur responsabilizou-se pela revisão das 60 candidatas da literatura acadêmica (55 com texto integral obtido, cinco excluídas por E5 e 51 finais após a avaliação de qualidade, incluindo o rebaixamento de A57 para QA inferior a 4,0), e Eric responsabilizou-se pela revisão das 61 candidatas da literatura cinzenta encaminhadas ao texto integral (24 excluídas, incluindo três por E5, e 37 finais incluídas, com restrição de uso numérico de C09, C16, C17 e C21). Os autores conferiram de modo dirigido as adaptações da QP2 (Tabela 18) e os 20 casos próximos dos cortes QA=4,0/4,5 e QG=4,0/4,5 (seis acadêmicos e 14 cinzentos), conforme o procedimento efetivamente realizado. A distribuição administrativa histórica na coluna `Avaliador` (aba `Fontes`) atribuiu 115 registros a Eric (41 cinzentos, 20 acadêmicos e 54 do *forward snowballing*) e 101 a Arthur (20 cinzentos, 40 acadêmicos e 41 do *forward snowballing*), mas representa apenas uma partição administrativa daquele arquivo, e não a divisão efetiva do trabalho. Os registros preservados na aba `Auditoria_itens` e nos arquivos do repositório identificam nominalmente os itens examinados, as fontes, as evidências, o avaliador atribuído e as decisões finais (bem como seus efeitos, como o rebaixamento de A57 e a restrição de uso numérico de C09, C16, C17 e C21). A aba `Auditoria_registro` indica, para cada afirmação da seção 3.3.7, o arquivo que a documenta e o que ele não documenta: os registros não documentam individualmente cada confirmação ou alteração humana realizada em cada nota, excerto ou adaptação.
+Na divisão efetiva de responsabilidade posterior à seleção, Arthur responsabilizou-se pela revisão das 60 candidatas da literatura acadêmica (55 com texto integral obtido, cinco excluídas por E5 e 50 finais após a avaliação de qualidade e a auditoria, incluindo o rebaixamento de A57 para QA inferior a 4,0 e a exclusão de A40 na auditoria final), e Eric responsabilizou-se pela revisão das 61 candidatas da literatura cinzenta encaminhadas ao texto integral (24 excluídas, incluindo três por E5, e 37 finais incluídas, com restrição de uso numérico de C09, C16, C17 e C21). Os autores conferiram de modo dirigido as adaptações da QP2 (Tabela 12) e os 20 casos próximos dos cortes QA=4,0/4,5 e QG=4,0/4,5 (seis acadêmicos e 14 cinzentos), conforme o procedimento efetivamente realizado. A distribuição administrativa histórica na coluna `Avaliador` (aba `Fontes`) atribuiu 115 registros a Eric (41 cinzentos, 20 acadêmicos e 54 do *forward snowballing*) e 101 a Arthur (20 cinzentos, 40 acadêmicos e 41 do *forward snowballing*), mas representa apenas uma partição administrativa daquele arquivo, e não a divisão efetiva do trabalho. Os registros preservados na aba `Auditoria_itens` e nos arquivos do repositório identificam nominalmente os itens examinados, as fontes, as evidências, o avaliador atribuído e as decisões finais (bem como seus efeitos, como o rebaixamento de A57, a exclusão de A40 e a restrição de uso numérico de C09, C16, C17 e C21). A aba `Auditoria_registro` indica, para cada afirmação da seção 3.2.7, o arquivo que a documenta e o que ele não documenta: os registros não documentam individualmente cada confirmação ou alteração humana realizada em cada nota, excerto ou adaptação.
 
 ## Rastreabilidade entre evidências e Tabelas QP1–QP3
 
-Cada evidência válida recebeu o identificador `<fonte>-e<NN>`, na ordem da ficha de extração. Na QP1 (Tabela 17), cada ID de uma célula remete às evidências da fonte codificadas na etapa da linha; nenhuma célula cita fonte sem evidência na etapa. Na QP2 (Tabela 18), cada linha remete às evidências que sustentam a adaptação. Na QP3 (Tabela 19), cada tema remete às evidências codificadas nele, segundo a definição operacional abaixo; uma evidência pode integrar mais de um tema. A codificação final foi consolidada com apoio do modelo de linguagem a partir das fichas de extração e pode ser conferida pelo identificador de cada evidência.
+Cada evidência válida recebeu o identificador `<fonte>-e<NN>`, na ordem da ficha de extração. Na QP1 (Tabela 11), cada ID de uma célula remete às evidências da fonte codificadas na etapa da linha; nenhuma célula cita fonte sem evidência na etapa. Na QP2 (Tabela 12), cada linha remete às evidências que sustentam a adaptação. Na QP3 (Tabela 13), cada tema remete às evidências codificadas nele, segundo a definição operacional abaixo; uma evidência pode integrar mais de um tema. A codificação final foi consolidada com apoio do modelo de linguagem a partir das fichas de extração e pode ser conferida pelo identificador de cada evidência.
 
-### Tabela 19: temas, definições e frequências
+### Tabela 13: temas, definições e frequências
 
 A frequência conta as fontes com ao menos uma evidência codificada no tema; não mede eficácia.
 
@@ -137,10 +238,10 @@ A frequência conta as fontes com ao menos uma evidência codificada no tema; n�
 |---|---|---|---|---|---|
 | T01 | Medallion para documentos RAG | Camadas Bronze/Silver/Gold aplicadas a artefatos documentais do pipeline RAG | Acadêmica | 1/0 | 1 |
 | T02 | Índices federados por domínio | Índices e documentos mantidos por domínio ou instituição, com roteamento federado | Acadêmica | 2/0 | 3 |
-| T03 | Filtros seletivos e planejamento na busca vetorial | Decisão sobre onde e como aplicar filtros de atributos na busca vetorial (pré/pós-filtro, pushdown, varredura iterativa, seletividade) | Ambas | 6/1 | 7 |
-| T04 | Autorização antes da geração | Controle de acesso aplicado na recuperação ou antes do prompt (ACL, RBAC/ABAC/PBAC, IAM da fonte, finalidade) | Ambas | 7/4 | 14 |
+| T03 | Filtros seletivos e planejamento na busca vetorial | Decisão sobre onde e como aplicar filtros de atributos na busca vetorial (pré/pós-filtro, pushdown, varredura iterativa, seletividade) | Ambas | 5/1 | 6 |
+| T04 | Autorização antes da geração | Controle de acesso aplicado na recuperação ou antes do prompt (ACL, RBAC/ABAC/PBAC, IAM da fonte, finalidade) | Ambas | 6/4 | 13 |
 | T05 | Linhagem e traces por resposta | Registro de proveniência ou trace que liga fonte, trecho, rota e resposta | Ambas | 6/1 | 8 |
-| T06 | Chunking estrutural e contexto | Preservação de estrutura, tabelas e hierarquia ou inclusão de contexto e metadados do documento no chunk | Ambas | 15/5 | 25 |
+| T06 | Chunking estrutural e contexto | Preservação de estrutura, tabelas e hierarquia ou inclusão de contexto e metadados do documento no chunk | Ambas | 14/5 | 24 |
 | T07 | Retenção por artefato e mascaramento de PII | Minimização, redação ou mascaramento de dados pessoais e prazos de retenção por artefato ou camada | Ambas | 4/2 | 8 |
 | T08 | Índices ANN, WAL e latência filtrada | Mecanismos internos de construção, atualização, compactação e manutenção de índices ANN | Acadêmica | 6/0 | 14 |
 | T09 | Métricas intrínsecas de chunk | Medidas da qualidade do fragmento independentes da resposta final | Acadêmica | 3/0 | 3 |
@@ -148,29 +249,29 @@ A frequência conta as fontes com ao menos uma evidência codificada no tema; n�
 | T11 | Defasagem de estado entre índices, fontes e permissões | Divergência entre o estado do índice e o da fonte ou das permissões, e sua ressincronização | Ambas | 3/2 | 7 |
 | T12 | Exclusão em índices e derivados | Remoção de documentos ou dados de índices e derivados (tombstone, purge, compactação, eliminação criptográfica, verificação) | Ambas | 7/3 | 11 |
 | T13 | Ingestão idempotente e retomável | Ingestão ou reprocessamento controlado por hash de conteúdo, checkpoints e filas de falha | Cinzenta | 0/2 | 2 |
-| T14 | Migração de embedding e troca de versão | Troca de modelo de embedding, índice ou configuração com validação, versão e rollback | Ambas | 4/2 | 7 |
+| T14 | Migração de embedding e troca de versão | Troca de modelo de embedding, índice ou configuração com validação, versão e rollback | Ambas | 3/2 | 6 |
 
 ### Correspondência com os 34 temas da planilha de extração
 
-A planilha da literatura cinzenta (aba QP3) registrou 34 temas iniciais, com fontes atribuídas no nível da fonte. Dezessete deles foram agregados nas linhas da Tabela 19; três linhas (T01–T03) são temas novos, desdobrados das adaptações da QP2; os 17 restantes foram tratados no texto da QP1 e da QP2 ou permanecem só neste suplemento. As frequências da planilha e as da Tabela 19 diferem porque a tabela recodificou evidência a evidência, com as definições acima, e porque A57 deixou o corpus.
+A planilha da literatura cinzenta (aba QP3) registrou 34 temas iniciais, com fontes atribuídas no nível da fonte. A Tabela 13 detalha os temas mais específicos de engenharia de dados, segundo a lente da seção 2 do artigo (permissões, versões, estrutura documental, artefatos derivados e exclusão), nos quais a comparação entre as literaturas é mais informativa, por aparecerem em uma só delas ou por sustentarem adaptações e desafios da QP2. Dezessete temas da planilha foram agregados em 11 linhas da Tabela 13; três linhas (T01–T03) são temas novos, desdobrados das adaptações da QP2. Os 17 restantes aparecem nas duas literaturas; a maioria trata da configuração da recuperação e da avaliação, e quase todos já constam por etapa na Tabela 11 ou são discutidos na seção 5 do artigo. As frequências da planilha e as da Tabela 13 diferem porque a tabela recodificou evidência a evidência, com as definições acima, e porque A57 e A40 deixaram o corpus; a coluna do corpus final já desconta as duas.
 
-| Tema da planilha | Etapa | Acad./cinz. (planilha) | Acad./cinz. (corpus final) | Linha da Tabela 19 |
+| Tema da planilha | Etapa | Acad./cinz. (planilha) | Acad./cinz. (corpus final) | Linha da Tabela 13 |
 |---|---|---|---|---|
 | Curadoria, inventário e confiabilidade das fontes | S1 | 6/4 | 6/4 | — |
 | Monitorar mudança e obsolescência das fontes | S1/S7 | 3/2 | 3/2 | — |
 | Qualidade da extração (OCR/parsing) medida pelo efeito no RAG | S2 | 4/4 | 4/4 | — |
-| Preservar tabelas e estrutura na extração e no chunking | S2/S4 | 12/4 | 12/4 | T06 Chunking estrutural e contexto |
+| Preservar tabelas e estrutura na extração e no chunking | S2/S4 | 12/4 | 11/4 | T06 Chunking estrutural e contexto |
 | Ingestão idempotente e retomável (hash, checkpoint) | S2 | 0/2 | 0/2 | T13 Ingestão idempotente e retomável |
 | Redação/mascaramento de PII e minimização | S2/Seg. | 5/2 | 5/2 | T07 Retenção por artefato e mascaramento de PII |
 | Vetores no banco já existente (relacional/OLAP/lakehouse) | S3 | 3/3 | 3/3 | — |
-| Dispensar índice ANN conforme escala e uso | S3 | 2/2 | 2/2 | — |
+| Dispensar índice ANN conforme escala e uso | S3 | 2/2 | 1/2 | — |
 | Grafo de conhecimento construído dos documentos | S3/S4 | 6/1 | 6/1 | — |
 | Deduplicação e filtro de ruído/baixa informação | S4 | 5/4 | 5/4 | — |
 | Enriquecer o chunk com contexto e metadados do documento | S4 | 10/5 | 9/5 | T06 Chunking estrutural e contexto |
 | Chunking semântico | S4 | 4/3 | 4/3 | — |
 | Tamanho/granularidade do chunk definido por experimento | S4 | 11/3 | 11/3 | — |
 | Métricas intrínsecas de qualidade do chunk | S4 | 3/0 | 3/0 | T09 Métricas intrínsecas de chunk |
-| Busca híbrida e fusão de rankings (RRF) | S5 | 4/4 | 4/4 | — |
+| Busca híbrida e fusão de rankings (RRF) | S5 | 4/4 | 3/4 | — |
 | Reranking (genérico ou ajustado ao domínio) | S5 | 3/4 | 3/4 | — |
 | Controle de acesso na recuperação (ACL/políticas) | S5 | 5/5 | 5/5 | T04 Autorização antes da geração |
 | Seleção do contexto sob orçamento de tokens | S5 | 4/0 | 4/0 | T10 Orçamento formal de contexto |
@@ -183,7 +284,7 @@ A planilha da literatura cinzenta (aba QP3) registrou 34 temas iniciais, com fon
 | Manutenção estrutural do índice ANN (reconstrução, split/merge) | S7 | 5/0 | 5/0 | T08 Índices ANN, WAL e latência filtrada |
 | Sincronização entre índices/armazenamentos e defasagem | S7 | 2/2 | 2/2 | T11 Defasagem de estado entre índices, fontes e permissões |
 | Versionamento do corpus/índice e rollback | S7 | 6/1 | 6/1 | T14 Migração de embedding e troca de versão |
-| Migração do modelo de embedding (re-embedding) | S7 | 2/1 | 2/1 | T14 Migração de embedding e troca de versão |
+| Migração do modelo de embedding (re-embedding) | S7 | 2/1 | 1/1 | T14 Migração de embedding e troca de versão |
 | Exclusão em índices vetoriais (tombstone, compactação, purge) | S8 | 5/2 | 5/2 | T12 Exclusão em índices e derivados |
 | Exclusão verificável e direito ao esquecimento | S8 | 2/2 | 2/2 | T12 Exclusão em índices e derivados |
 | Retenção por tipo de artefato (logs, prompts, camadas) | S8 | 1/2 | 1/2 | T07 Retenção por artefato e mascaramento de PII |
@@ -191,7 +292,7 @@ A planilha da literatura cinzenta (aba QP3) registrou 34 temas iniciais, com fon
 | Conteúdo indexado como vetor de ataque (envenenamento, injeção) | Seg. | 1/1 | 1/1 | — |
 | Custo como critério de decisão de dados | S2–S5 | 3/3 | 3/3 | — |
 
-## Lista completa das 88 fontes finais
+## Lista completa das 87 fontes finais
 
 | Código | Tipo | Ano | Título | Decisão |
 |---|---|---:|---|---|
@@ -229,7 +330,6 @@ A planilha da literatura cinzenta (aba QP3) registrou 34 temas iniciais, com fon
 | A36 | Acadêmica | 2026 | Vector Databases Under Realistic Workloads: Filtered Search, Churn, and Warm-Restart Behavior | Adequada |
 | A37 | Acadêmica | 2026 | Evaluation Methods for Inference-Time Retrieval-Augmented and Graph Retrieval-Augmented Large Language Models in Health Care: Scoping Review | Adequada |
 | A39 | Acadêmica | 2025 | RAGulating Compliance: A Multi-Agent Schema-Light Knowledge Graph for Regulatory Compliance QA | Adequada |
-| A40 | Acadêmica | 2026 | Retrieval-Augmented Generation At Enterprise Scale: Chunking Strategies, Vector Index Optimization, And Confidence-Calibrated Retrieval For Mission-Critical LLM Applications | Adequada |
 | A42 | Acadêmica | 2026 | Token-Budget-Aware Context Selection for RAG Via Integer Linear Programming | Adequada |
 | A43 | Acadêmica | 2026 | Adaptive Data Flywheel: Applying MAPE Control Loops to AI Agent Improvement | Adequada |
 | A44 | Acadêmica | 2026 | An Empirical Study of Knowledge Graph-Enhanced RAG for Information Security Compliance | Adequada |

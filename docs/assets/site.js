@@ -9,11 +9,11 @@ const fmt = (n) => Number(n).toLocaleString('pt-BR');
 const ST = [
   ['S1', 'Fontes', '"data source*" OR "knowledge source*" OR "source selection" OR "source curation" OR "corpus curation"', 542, 46, 6, 0, 11, 3],
   ['S2', 'Ingestão', '"data ingestion" OR "document ingestion" OR "data extraction" OR "document parsing" OR OCR OR crawl*', 340, 18, 15, 13, 26, 7],
-  ['S3', 'Armazenamento', '"vector database*" OR "vector store*" OR "vector index*" OR "document store*" OR "embedding store*"', 724, 13, 15, 11, 31, 4],
-  ['S4', 'Preparação', 'chunk* OR "text segment*" OR "document split*" OR "text preprocessing" OR "document preprocessing" OR "text normalization" OR "embedding generation"', 712, 81, 15, 30, 64, 18],
-  ['S5', 'Disponibilização', '"retrieval strateg*" OR "hybrid search" OR rerank* OR "metadata filter*" OR "context compression"', 768, 113, 15, 24, 46, 15],
+  ['S3', 'Armazenamento', '"vector database*" OR "vector store*" OR "vector index*" OR "document store*" OR "embedding store*"', 724, 13, 15, 11, 30, 4],
+  ['S4', 'Preparação', 'chunk* OR "text segment*" OR "document split*" OR "text preprocessing" OR "document preprocessing" OR "text normalization" OR "embedding generation"', 712, 81, 15, 30, 62, 18],
+  ['S5', 'Disponibilização', '"retrieval strateg*" OR "hybrid search" OR rerank* OR "metadata filter*" OR "context compression"', 768, 113, 15, 24, 44, 15],
   ['S6', 'Uso e feedback', '"RAG evaluation" OR "retrieval evaluation" OR observab* OR tracing OR "user feedback"', 290, 32, 15, 14, 34, 5],
-  ['S7', 'Manutenção', 'freshness OR reindex* OR "document update*" OR "corpus update*" OR "incremental update*" OR version*', 291, 19, 15, 4, 38, 8],
+  ['S7', 'Manutenção', 'freshness OR reindex* OR "document update*" OR "corpus update*" OR "incremental update*" OR version*', 291, 19, 15, 4, 37, 8],
   ['S8', 'Descarte', '"data deletion" OR "document deletion" OR deindex* OR erasure OR retention OR purge OR expiration', 99, 10, 10, 1, 11, 5],
 ];
 
@@ -76,7 +76,7 @@ const bar = (cls, v, label) => `<div class="b ${cls}" style="width:calc(${v / ma
 const rowsBars = ST.map((s) => [`<small>${s[0]}</small>${s[1]}`, s[1], s[7], s[8]]);
 $('#stageBars').innerHTML = rowsBars.map((r) => `<div class="lbl">${r[0]}</div><div class="pair">${bar('a', r[2], `${r[1]} · acadêmicas`)}${bar('g', r[3], `${r[1]} · cinzentas`)}</div>`).join('');
 document.querySelectorAll('#stageBars .b').forEach((b) => bindTip(b, esc(b.dataset.tip)));
-$('#stageTable').innerHTML = `<table><thead><tr><th>Etapa</th><th class="num">Acadêmicas (179 evidências)</th><th class="num">Cinzentas (65 evidências)</th></tr></thead><tbody>${ST.map((s) => `<tr><td>${s[0]} · ${s[1]}</td><td class="num">${s[7]}</td><td class="num">${s[8]}</td></tr>`).join('')}</tbody></table>`;
+$('#stageTable').innerHTML = `<table><thead><tr><th>Etapa</th><th class="num">Acadêmicas (175 evidências)</th><th class="num">Cinzentas (65 evidências)</th></tr></thead><tbody>${ST.map((s) => `<tr><td>${s[0]} · ${s[1]}</td><td class="num">${s[7]}</td><td class="num">${s[8]}</td></tr>`).join('')}</tbody></table>`;
 $('#bStageTable').addEventListener('click', (e) => {
   const t = $('#stageTable'); t.hidden = !t.hidden;
   e.currentTarget.setAttribute('aria-expanded', String(!t.hidden));
