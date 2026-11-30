@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1280" height="820" fill="#ffffff"/>
+
+<text x="175" y="34" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Literatura acadêmica</text>
+<text x="820" y="34" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Literatura cinzenta</text>
+<line x1="635" y1="22" x2="635" y2="740" stroke="#e5e7eb" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="30" y="52" width="290" height="62" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="175.0" y="80.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Buscas diretas</text>
+<text x="175.0" y="96.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">Scopus (3.142) e ACL Anthology (299)</text>
+<rect x="365" y="57" width="240" height="52" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="80.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Duplicatas entre bases (E1)</text>
+<text x="485.0" y="96.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">191 registros removidos</text>
+<line x1="320" y1="83.0" x2="365" y2="83.0" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="134" width="290" height="62" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="175.0" y="162.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Publicações únicas: 3.250</text>
+<text x="175.0" y="178.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">Backward snowballing: +845 novos</text>
+<line x1="175.0" y1="114" x2="175.0" y2="134" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<rect x="30" y="216" width="290" height="56" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="175.0" y="249.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Conjunto consolidado: 4.095</text>
+<rect x="365" y="219" width="240" height="50" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="241.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Não pré-triados: 1.863</text>
+<text x="485.0" y="257.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">sem decisão de exclusão</text>
+<line x1="175.0" y1="196" x2="175.0" y2="216" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="320" y1="244" x2="365" y2="244" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="298" width="290" height="62" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="39" y="313" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#4b5563">IA</text>
+<text x="175.0" y="330.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Pré-triados pelo modelo: 2.232</text>
+<text x="175.0" y="346.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">827 incluir · 781 excluir · 624 ambíguo</text>
+<rect x="365" y="303" width="240" height="52" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="326.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Não priorizados: 2.152</text>
+<text x="485.0" y="342.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">não apresentados nas 8 rodadas</text>
+<line x1="175.0" y1="272" x2="175.0" y2="298" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="320" y1="329.0" x2="365" y2="329.0" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="384" width="290" height="62" rx="5" ry="5" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.25"/>
+<text x="39" y="399" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#4b5563">HUMANO</text>
+<text x="175.0" y="416.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Avaliados pelos pesquisadores: 80</text>
+<text x="175.0" y="432.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">8 rodadas de 10 candidatos (Arthur)</text>
+<rect x="365" y="389" width="240" height="52" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="412.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Excluídos na triagem: 20</text>
+<text x="485.0" y="428.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">E3: 19 · E4: 1</text>
+<line x1="175.0" y1="360" x2="175.0" y2="384" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="320" y1="415.0" x2="365" y2="415.0" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="470" width="290" height="56" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="175.0" y="495.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Inclusões na triagem: 60</text>
+<text x="175.0" y="511.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">busca do texto integral</text>
+<rect x="365" y="473" width="240" height="50" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="495.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Excluídas por E5: 5</text>
+<text x="485.0" y="511.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">texto integral indisponível</text>
+<line x1="175.0" y1="446" x2="175.0" y2="470" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="320" y1="498" x2="365" y2="498" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="552" width="290" height="62" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="39" y="567" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#4b5563">IA + HUMANO</text>
+<text x="175.0" y="584.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Avaliadas na qualidade: 55</text>
+<text x="175.0" y="600.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">critérios QA1–QA6 (mín. 4,0)</text>
+<rect x="365" y="552" width="240" height="62" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="572.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Desconsideradas na QA: 5</text>
+<text x="485.0" y="588.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">A01, A28, A50, A57 (rebaixada)</text>
+<text x="485.0" y="604.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">e A40 (excluída na auditoria final)</text>
+<line x1="175.0" y1="526" x2="175.0" y2="552" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="320" y1="583.0" x2="365" y2="583.0" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="30" y="634" width="290" height="60" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.1"/>
+<text x="175.0" y="661.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Corpus acadêmico adequado: 50</text>
+<text x="175.0" y="677.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827">175 evidências · 255 associações S1–S8</text>
+<line x1="175.0" y1="614" x2="175.0" y2="634" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<rect x="365" y="632" width="240" height="64" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="485.0" y="653.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Forward snowballing (OpenAlex)</text>
+<text x="485.0" y="669.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">400 novos (95 priorizados)</text>
+<text x="485.0" y="685.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">encerrados por escopo</text>
+<line x1="320" y1="664" x2="365" y2="664" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="665" y="52" width="310" height="78" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="1.25"/>
+<text x="820.0" y="72.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Buscas em 3 frentes</text>
+<text x="820.0" y="88.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">DEV Community: 6.059 publicações</text>
+<text x="820.0" y="104.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">Hacker News: 92 consultas</text>
+<text x="820.0" y="120.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">Portais: 12 candidatas (9 incluídas)</text>
+<rect x="665" y="186" width="310" height="84" rx="5" ry="5" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.25"/>
+<text x="674" y="201" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#4b5563">IA + HUMANO</text>
+<text x="820.0" y="221.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Candidatos únicos: 210</text>
+<text x="820.0" y="237.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">198 APIs: pré-triagem IA + revisão de Eric</text>
+<text x="820.0" y="253.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">12 portais seguem direto ao texto integral</text>
+<rect x="1015" y="196" width="235" height="64" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="1132.5" y="225.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Excluídos na pré-triagem: 149</text>
+<text x="1132.5" y="241.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">E3 ou E4 (título/descrição)</text>
+<line x1="820.0" y1="130" x2="820.0" y2="186" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="975" y1="228" x2="1015" y2="228" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="665" y="340" width="310" height="84" rx="5" ry="5" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.25"/>
+<text x="674" y="355" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#4b5563">IA + HUMANO</text>
+<text x="820.0" y="375.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Candidatas ao texto integral: 61</text>
+<text x="820.0" y="391.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">decisões finais de Eric e notas QG1–QG6</text>
+<text x="820.0" y="407.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">(2 cópias via Wayback Machine)</text>
+<rect x="1015" y="336" width="235" height="92" rx="5" ry="5" fill="#f9fafb" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4"/>
+<text x="1132.5" y="371.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Excluídas na avaliação: 24</text>
+<text x="1132.5" y="387.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">QG &lt; 4: 9 · E4: 6 · E5: 3</text>
+<text x="1132.5" y="403.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#4b5563">I1: 3 · QG1=0: 2 · QG6=0: 1</text>
+<line x1="820.0" y1="270" x2="820.0" y2="340" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="975" y1="382" x2="1015" y2="382" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<rect x="665" y="502" width="310" height="68" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.1"/>
+<text x="820.0" y="533.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Corpus cinzento incluído: 37</text>
+<text x="820.0" y="549.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827">14 DEV · 14 HN · 9 portais · 65 evidências</text>
+<line x1="820.0" y1="424" x2="820.0" y2="502" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<rect x="665" y="632" width="310" height="64" rx="5" ry="5" fill="#ffffff" stroke="#1f2937" stroke-width="2.1"/>
+<text x="820.0" y="661.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">Corpus final da revisão: 87 fontes</text>
+<text x="820.0" y="677.0" text-anchor="middle" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827">50 acadêmicas + 37 cinzentas · 240 evidências</text>
+<line x1="820.0" y1="570" x2="820.0" y2="632" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<path d="M 175.0 694 L 175.0 722 L 765.0 722 L 765.0 696" fill="none" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<line x1="30" y1="775" x2="72" y2="775" stroke="#1f2937" stroke-width="1.25" marker-end="url(#arr)"/>
+<text x="80" y="779" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#4b5563">fluxo principal</text>
+<line x1="185" y1="775" x2="227" y2="775" stroke="#1f2937" stroke-width="1.25" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+<text x="235" y="779" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#4b5563">exclusão / não avançou</text>
+<rect x="395" y="766" width="24" height="16" rx="3" fill="#e5e7eb" stroke="#1f2937" stroke-width="1.25"/>
+<text x="427" y="779" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#4b5563">decisão humana</text>
+<rect x="545" y="766" width="24" height="16" rx="3" fill="#ffffff" stroke="#1f2937" stroke-width="2.1"/>
+<text x="577" y="779" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#4b5563">corpus final</text>
+<text x="675" y="779" font-family="Liberation Sans, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#4b5563">IA: apoio por modelo de linguagem, sem decisão de elegibilidade</text>
+</svg>

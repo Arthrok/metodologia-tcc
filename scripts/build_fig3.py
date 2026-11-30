@@ -90,11 +90,11 @@ def build_svg():
     parts.append(arrow(ax+aw, ys[5]+28, sx, ys[5]+28, dashed=True))
 
     parts.append(box(ax, ys[6], aw, h, "Avaliadas na qualidade: 55", ["critérios QA1–QA6 (mín. 4,0)"], tag="IA + HUMANO"))
-    parts.append(box(sx, ys[6]+5, sw, 52, "Desconsideradas na QA: 4", ["A01, A28, A50 e A57 (rebaixada)"], dashed=True))
+    parts.append(box(sx, ys[6], sw, 62, "Desconsideradas na QA: 5", ["A01, A28, A50, A57 (rebaixada)", "e A40 (excluída na auditoria final)"], dashed=True))
     parts.append(arrow(ax+aw/2, ys[5]+56, ax+aw/2, ys[6]))
     parts.append(arrow(ax+aw, ys[6]+h/2, sx, ys[6]+h/2, dashed=True))
 
-    parts.append(box(ax, ys[7], aw, 60, "Corpus acadêmico adequado: 51", ["179 evidências · 261 associações S1–S8"], thick=True))
+    parts.append(box(ax, ys[7], aw, 60, "Corpus acadêmico adequado: 50", ["175 evidências · 255 associações S1–S8"], thick=True))
     parts.append(arrow(ax+aw/2, ys[6]+h, ax+aw/2, ys[7]))
 
     # Forward snowballing note box (bottom-right of academic side)
@@ -120,10 +120,10 @@ def build_svg():
     parts.append(box(gx, 502, gw, 68, "Corpus cinzento incluído: 37", ["14 DEV · 14 HN · 9 portais · 65 evidências"], thick=True))
     parts.append(arrow(gx+gw/2, 424, gx+gw/2, 502))
 
-    # Final combined corpus summary box (joined from 51 academic + 37 grey)
-    parts.append(box(gx, 632, gw, 64, "Corpus final da revisão: 88 fontes", ["51 acadêmicas + 37 cinzentas · 244 evidências"], human=False, thick=True))
+    # Final combined corpus summary box (joined from 50 academic + 37 grey)
+    parts.append(box(gx, 632, gw, 64, "Corpus final da revisão: 87 fontes", ["50 acadêmicas + 37 cinzentas · 240 evidências"], human=False, thick=True))
     parts.append(arrow(gx+gw/2, 570, gx+gw/2, 632))
-    # Route dashed/solid connector from bottom of academic 51 into final 88 box
+    # Route dashed/solid connector from bottom of academic 50 into final 87 box
     parts.append(f'<path d="M {ax+aw/2} {ys[7]+60} L {ax+aw/2} 722 L {gx+gw/2 - 55} 722 L {gx+gw/2 - 55} 696" fill="none" stroke="{STROKE}" stroke-width="1.25" marker-end="url(#arr)"/>')
 
     # Bottom Legend matching Figure 2
