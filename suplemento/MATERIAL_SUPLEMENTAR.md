@@ -400,7 +400,7 @@ As localizações e os excertos de cada evidência constam da aba Evidencias.
 
 ## Páginas componentes e auditoria bibliográfica de fontes cinzentas
 
-Na tabela `Fontes` da planilha `Registros_MLR.xlsx`, as fontes de portais institucionais e `C22` registravam inicialmente `None` (para `C29`–`C34`, `C36` e `C37`) ou `2025` (para `C22`). A conferência documental nos arquivos HTML arquivados em 13/11/2026 e nas URLs originais comprovou as seguintes datas e páginas componentes, mantidas em `corpus.bib` sem alterar os IDs das fontes nem os registros históricos da planilha:
+Na tabela `Fontes` da planilha `Registros_MLR.xlsx`, as fontes de portais institucionais e `C22` registravam inicialmente `None` (para `C29`–`C34`, `C36` e `C37`) ou `2025` (para `C22`). A conferência documental nos arquivos HTML arquivados em 12/10/2026 e nas URLs originais comprovou as seguintes datas e páginas componentes, mantidas em `corpus.bib` sem alterar os IDs das fontes nem os registros históricos da planilha:
 
 - **C22 (`CD133`):** publicação verificada em 21/11/2024 (`2024-11-21`). Valor anterior: `2025`.
 - **C29 (`PT01` — série de 6 páginas):** página principal (`rag-preparation-phase`, `ms.date` 2025-10-10) e páginas adicionais da série:
@@ -411,7 +411,7 @@ Na tabela `Fontes` da planilha `Registros_MLR.xlsx`, as fontes de portais instit
   - `https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-information-retrieval` (`2026-06-22`)
   - `https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-llm-evaluation-phase` (`2025-10-10`)
 - **C30 (`PT04`):** publicação e modificação verificadas em 18/09/2025 (`article:published_time = 2025-09-18`). Valor anterior: `None`.
-- **C31 (`PT06`):** última atualização verificada em 13/11/2026 (`dateModified = 2026-11-13 UTC`). Valor anterior: `None` (`2025/2026` neste documento).
+- **C31 (`PT06`):** última atualização verificada em 12/10/2026 (`dateModified = 2026-11-13 UTC`). Valor anterior: `None` (`2025/2026` neste documento).
 - **C32 (`PT07` — série de 2 páginas):** página principal (`quality-data-pipeline-rag`, origem de `C32-e01` e `C32-e02`, `dateModified` 2026-10-06) e página complementar (`fundamentals-data-pipeline-steps`, `dateModified` 2026-09-15 na cópia arquivada; 2026-11-15 online):
   - `https://docs.databricks.com/aws/en/generative-ai/tutorials/ai-cookbook/quality-data-pipeline-rag`
   - `https://docs.databricks.com/aws/en/generative-ai/tutorials/ai-cookbook/fundamentals-data-pipeline-steps`
@@ -420,4 +420,4 @@ Na tabela `Fontes` da planilha `Registros_MLR.xlsx`, as fontes de portais instit
   - `https://www.ibm.com/think/architectures/rag-cookbook/data-ingestion`
   - `https://www.ibm.com/think/architectures/rag-cookbook/chunking`
 - **C36 (`PT11`):** publicação verificada em 14/08/2024 (`datePublished = 2024-08-14`). Valor anterior: `None`.
-- **C37 (`PT12`):** página original registrada no Wayback Machine desde abril de 2023; entretanto, a versão efetivamente consultada e arquivada em 13/11/2026 (`PT12.html` / `PT12.txt`) declara publicação/revisão em 28/06/2025 (`datePublished = 2025-06-28`) e atualização em 21/10/2026 (`dateModified = 2026-10-21`), referenciando inclusive técnicas de 2024 no texto. Portanto, atende ao recorte temporal `I1` (≥ 2024) e permanece elegível como `2025`.
+- **C37 (`PT12`):** página original registrada no Wayback Machine desde abril de 2023; entretanto, a versão efetivamente consultada e arquivada em 12/10/2026 (`PT12.html` / `PT12.txt`) declara publicação/revisão em 28/06/2025 (`datePublished = 2025-06-28`) e atualização em 21/10/2026 (`dateModified = 2026-10-21`), referenciando inclusive técnicas de 2024 no texto. Portanto, atende ao recorte temporal `I1` (≥ 2024) e permanece elegível como `2025`.
